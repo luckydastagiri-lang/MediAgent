@@ -1,0 +1,10 @@
+{
+  "name": "MediAgent Telemedicine Prescreener",
+  "description": "An intelligent clinical prescreener supporting text descriptions, medical image triage, and real-time speech-to-speech voice conversations.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
